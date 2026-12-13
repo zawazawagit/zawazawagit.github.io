@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAKIZAWA | 伝えたいことを、伝わるカタチに</title>
+  <meta name="description" content="Web・グラフィック・動画を中心に、伝えたいことが伝わるデザインを制作しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@300;400&family=Noto+Serif+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- SNSやLINEでURLを共有したときの表示 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TAKIZAWA | 伝えたいことを、伝わるカタチに">
+  <meta property="og:description" content="Web・グラフィック・動画を中心に、伝えたいことが伝わるデザインを制作しています。">
+  <meta property="og:url" content="https://zawazawagit.github.io/">
+  <meta property="og:image" content="https://zawazawagit.github.io/images/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== オープニング（最初の幕） ===== -->
+  <div class="opening" aria-hidden="true">
+    <span class="opening__text">idea <span class="opening__arrow">⟶</span> form.</span>
+  </div>
+
+  <!-- ===== ヘッダー ===== -->
+  <header class="header" id="top">
+    <a href="#top" class="header__logo">TAKIZAWA</a>
+    <nav class="header__nav" aria-label="メインメニュー">
+      <ul class="header__list">
+        <li><a href="#stance">Our Stance</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="header__contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="header__menu" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+
+    <!-- ===== ① HERO ===== -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="line"><span class="line__in"><span class="hero__lg">伝えたい</span><span class="hero__sm">ことを、</span></span></span>
+            <span class="line"><span class="line__in"><span class="hero__lg">伝わる</span></span></span>
+            <span class="line"><span class="line__in"><span class="hero__xl">カタチに</span></span></span>
+          </h1>
+          <p class="hero__en">
+            <span class="line"><span class="line__in">idea <span class="hero__arrow">⟶</span> form.</span></span>
+          </p>
+          <p class="hero__sub">
+            <span class="line"><span class="line__in">Shaping ideas through design.</span></span>
+          </p>
+          <a href="#works" class="btn-line hero__btn">実績を見る<span class="btn-line__tri" aria-hidden="true"></span></a>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+            <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+            <img class="hero__chara" src="images/chara.png" alt="ピーチ色のキャラクター" width="327" height="443">
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span>Scroll</span></div>
+    </section>
+
+    <!-- ===== Our Stance ===== -->
+    <section class="stance" id="stance">
+      <div class="container stance__inner">
+        <div class="stance__text">
+          <h2 class="sec-title js-reveal">Our Stance</h2>
+          <span class="sec-bar js-bar" aria-hidden="true"></span>
+          <p class="stance__lead js-reveal">何を作るかが決まっていなくても、<br>ご相談いただけます。<br>今のお困りごとや届けたい相手を伺い、Web・グラフィック・動画から、目的に合う伝え方をご提案します。</p>
+        </div>
+
+        <!-- 3つの輪（Figma の配置どおり。数字は図の中の座標） -->
+        <div class="stance__orbit js-orbit">
+          <svg class="orbit-svg" viewBox="0 -10 1360 960" role="img" aria-label="Listen・Organize・Shape の3つの輪">
+            <!-- 楕円 -->
+            <ellipse class="orbit__ring" pathLength="1" cx="415" cy="482" rx="325" ry="170" transform="rotate(-19.7 415 482)"/>
+            <ellipse class="orbit__ring" pathLength="1" cx="936" cy="357" rx="325" ry="170" transform="rotate(-19.7 936 357)"/>
+            <ellipse class="orbit__ring" pathLength="1" cx="661" cy="662" rx="325" ry="170" transform="rotate(-19.7 661 662)"/>
+
+            <!-- 楕円から伸びる線（点＋縦線）と説明文 -->
+            <g class="leader leader--1">
+              <line class="leader__line" pathLength="1" x1="522" y1="300" x2="522" y2="212"/>
+              <circle class="leader__dot" cx="522" cy="310" r="7"/>
+              <text class="orbit__note" x="57" y="118">事業やサービスで大切にしていること、<tspan x="57" dy="37">今の発信で困っていることを伺います。</tspan><tspan x="57" dy="37">イメージがまだ曖昧な段階から相談できます。</tspan></text>
+            </g>
+            <g class="leader leader--2">
+              <line class="leader__line" pathLength="1" x1="1127" y1="190" x2="1127" y2="102"/>
+              <circle class="leader__dot" cx="1127" cy="200" r="7"/>
+              <text class="orbit__note" x="765" y="28">誰に何を知ってもらい、その先でどう動いてほ<tspan x="765" dy="37">しいかを整理します。そこから載せる情報と</tspan><tspan x="765" dy="37">見せる順番を考えます。</tspan></text>
+            </g>
+            <g class="leader leader--3">
+              <line class="leader__line" pathLength="1" x1="862" y1="698" x2="862" y2="788"/>
+              <circle class="leader__dot" cx="862" cy="688" r="7"/>
+              <text class="orbit__note" x="752" y="840">ページの構成、写真の見せ方、短い動画<tspan x="752" dy="37">など、伝えたい内容に合う表現を選び、</tspan><tspan x="752" dy="37">具体的なデザインにします。</tspan></text>
+            </g>
+
+            <!-- 青い四角と見出し -->
+            <g class="orbit__label orbit__label--1">
+              <rect class="orbit__sq" x="382" y="358" width="24" height="24"/>
+              <text class="orbit__en" x="285" y="475">Listen</text>
+              <text class="orbit__ja" x="295" y="522">想いや<tspan x="295" dy="44">課題を聞く</tspan></text>
+            </g>
+            <g class="orbit__label orbit__label--2">
+              <rect class="orbit__sq" x="909" y="235" width="24" height="24"/>
+              <text class="orbit__en" x="778" y="342">Organize</text>
+              <text class="orbit__ja" x="778" y="393">伝える内容を<tspan x="778" dy="44">整理する</tspan></text>
+            </g>
+            <g class="orbit__label orbit__label--3">
+              <rect class="orbit__sq" x="623" y="576" width="24" height="24"/>
+              <text class="orbit__en" x="528" y="675">Shape</text>
+              <text class="orbit__ja" x="528" y="728">目的に合う<tspan x="528" dy="44">表現を形にする</tspan></text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Listen / Organize / Shape
+         文章はふつうにスクロールし、右の図だけが画面に残って、スクロール量に合わせて形が変わります ===== -->
+    <section class="process" id="process" data-step="0">
+      <div class="process__inner">
+
+        <!-- 左：ナビゲーション（画面に残る） -->
+        <nav class="process__nav" aria-label="制作の3ステップ">
+          <span class="process__rail" aria-hidden="true"><span class="process__bar"></span></span>
+          <ol>
+            <li><button type="button" data-go="0">Listen</button></li>
+            <li><button type="button" data-go="1">Organize</button></li>
+            <li><button type="button" data-go="2">Shape</button></li>
+          </ol>
+        </nav>
+
+        <!-- 中央：文章（ふつうにスクロール） -->
+        <div class="process__texts">
+          <article class="step" data-index="0">
+            <h3 class="step__head"><span class="step__name">Listen</span><span class="step__dash" aria-hidden="true"></span><span class="step__desc">想いや課題を聞く</span></h3>
+            <p class="step__lead">きっかけから、聞かせてください。</p>
+            <div class="step__body">
+              <p>最初に伺うのは、見た目の好みよりも、そう感じた背景です。<br>どんな相手に見てもらうことが多いのか。説明するとよく聞き<br>返されることは何か。相談の入り口で止まりやすいのか、比較の<br>段階で迷われやすいのか。日々のやり取りをたどることで、<br>伝わりにくさが生まれている場所が見えてきます。</p>
+              <p>たとえば「サービスページを見直したい」というご相談でも、<br>サービスごとの違いが伝わりにくい場合と、相談したあとに<br>何が起こるか分かりにくい場合では、見直すべき箇所が異なります。<br>今あるサイトや資料、普段使っている言葉、残したい写真や雰囲気も<br>一緒に確認し、事業らしさと見直しのポイントを切り分けます。</p>
+              <p>聞くことは、要望を受け取るだけではありません。<br>何を変えるかだけでなく、なぜ変えたいのかまで共有することで、<br>次に整理すべき情報の輪郭が定まります。</p>
+            </div>
+          </article>
+
+          <article class="step" data-index="1">
+            <h3 class="step__head"><span class="step__name">Organize</span><span class="step__dash" aria-hidden="true"></span><span class="step__desc">伝える内容を整理する</span></h3>
+            <p class="step__lead">「誰に、何を、<br>どの順番で伝えるかを、整理します。</p>
+            <div class="step__body">
+              <p>聞いた内容をそのまま並べるのではなく、読み手が理解しやすい<br>順序へ組み替えていきます。最初に知ってほしいことは何か。<br>安心につながる材料は何か。詳しい説明はどの段階で見せるべきか。<br>届けたい相手の視点に立つことで、情報の優先順位が見えてきます。</p>
+              <p>たとえば初めてサイトを見る人には、何をしているのか、どんな<br>特徴があるのか、相談しやすいのかが先に必要です。一方で比較検討の<br>段階にいる人には、違いが分かる説明、実績、相談後の流れが判断材料<br>になります。同じ情報でも、並び方が変わるだけで伝わり方は大きく<br>変わります。</p>
+              <p>整理の目的は、情報を減らすことだけではありません。<br>読む人が迷わず理解し、次の行動へ進める構造をつくることです。<br>そのために、伝える内容を「最初に伝えること」「補足すること」<br>「必要に応じて深掘ること」に分け、伝達の設計を整えます。</p>
+            </div>
+          </article>
+
+          <article class="step" data-index="2">
+            <h3 class="step__head"><span class="step__name">Shape</span><span class="step__dash" aria-hidden="true"></span><span class="step__desc">目的に合う表現を形にする</span></h3>
+            <p class="step__lead">「目的に合う表現へ、<br>具体的に落とし込みます。</p>
+            <div class="step__body">
+              <p>整理した内容をもとに、伝えたいことが正確に、<br>心地よく届くように表現を設計します。構成・言葉・<br>写真や図・表現手段を組み合わせ、目的に合った<br>かたちへと具体化します。</p>
+              <p>情報の優先度や流れ、見せ方の工夫までを一貫して<br>設計し、理解しやすく、次の行動につながる表現に<br>仕上げます。</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- 右：図（画面に残り、スクロールで形が変わる） -->
+        <div class="process__figure">
+          <svg class="diagram" viewBox="0 0 600 580" role="img" aria-label="ステップの図">
+            <defs>
+              <linearGradient id="gCore" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1c55ff"/>
+                <stop offset="1" stop-color="#0030b8"/>
+              </linearGradient>
+              <linearGradient id="gCoreShape" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#5b8bff"/>
+                <stop offset=".55" stop-color="#0d46f0"/>
+                <stop offset="1" stop-color="#7da2ff"/>
+              </linearGradient>
+              <radialGradient id="gGlow">
+                <stop offset=".45" stop-color="#2a63ff" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#2a63ff" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="gLayer" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#9db6ff" stop-opacity=".55"/>
+              </linearGradient>
+              <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+                <path d="M1,1 L8,5 L1,9" fill="none" stroke="#0248fb" stroke-width="1.2"/>
+              </marker>
+            </defs>
+
+            <!-- 光（Shapeで広がる）と外周（Listenの輪 → 中心へ縮む） -->
+            <circle class="m-glow" cx="300" cy="240" r="175" fill="url(#gGlow)"/>
+            <circle class="m-ring" cx="300" cy="250" r="158"/>
+
+            <!-- Listen の図 -->
+            <g class="d" data-d="0">
+              <line class="d-line" pathLength="1" x1="243" y1="193" x2="140" y2="90"/>
+              <line class="d-line" pathLength="1" x1="357" y1="193" x2="460" y2="90"/>
+              <line class="d-line" pathLength="1" x1="243" y1="307" x2="140" y2="410"/>
+              <line class="d-line" pathLength="1" x1="357" y1="307" x2="460" y2="410"/>
+              <circle class="d-dot" cx="188" cy="138" r="5"/>
+              <circle class="d-dot" cx="412" cy="138" r="5"/>
+              <circle class="d-dot" cx="188" cy="362" r="5"/>
+              <circle class="d-dot" cx="412" cy="362" r="5"/>
+              <g class="pill" transform="translate(90 72)"><rect x="-64" y="-21" width="128" height="42" rx="21"/><text>きっかけ</text></g>
+              <g class="pill" transform="translate(510 72)"><rect x="-70" y="-21" width="140" height="42" rx="21"/><text>相手の反応</text></g>
+              <g class="pill" transform="translate(88 428)"><rect x="-72" y="-21" width="144" height="42" rx="21"/><text>伝わりにくさ</text></g>
+              <g class="pill" transform="translate(512 428)"><rect x="-76" y="-21" width="152" height="42" rx="21"/><text>残したいもの</text></g>
+              <line class="d-line" pathLength="1" x1="287" y1="458" x2="287" y2="488"/>
+              <line class="d-line" pathLength="1" x1="313" y1="458" x2="313" y2="488"/>
+              <g class="concl"><text x="300" y="528">課題の輪郭が見えてくる</text><line class="d-line d-line--under" pathLength="1" x1="175" y1="548" x2="425" y2="548"/></g>
+            </g>
+
+            <!-- Organize の図 -->
+            <g class="d" data-d="1">
+              <g class="pill" transform="translate(300 42)"><rect x="-84" y="-21" width="168" height="42" rx="21"/><text>届けたい相手</text></g>
+              <circle class="d-dot" cx="300" cy="92" r="5"/>
+              <line class="d-line" pathLength="1" x1="300" y1="92" x2="300" y2="170"/>
+              <line class="d-line" pathLength="1" x1="240" y1="300" x2="172" y2="340"/>
+              <line class="d-line" pathLength="1" x1="360" y1="300" x2="428" y2="340"/>
+              <circle class="d-dot" cx="172" cy="340" r="5"/>
+              <circle class="d-dot" cx="428" cy="340" r="5"/>
+              <g class="pill" transform="translate(140 378)"><rect x="-68" y="-21" width="136" height="42" rx="21"/><text>優先順位</text></g>
+              <g class="pill" transform="translate(460 378)"><rect x="-72" y="-21" width="144" height="42" rx="21"/><text>情報の流れ</text></g>
+              <line class="d-line d-line--blue" pathLength="1" x1="300" y1="345" x2="300" y2="392" marker-end="url(#arrowHead)"/>
+              <g class="layers">
+                <ellipse class="layer" cx="300" cy="476" rx="122" ry="20"/>
+                <ellipse class="layer" cx="300" cy="446" rx="122" ry="20"/>
+                <ellipse class="layer" cx="300" cy="416" rx="114" ry="20"/>
+              </g>
+              <path class="d-line d-line--blue" pathLength="1" d="M210,500 C214,530 240,540 312,536" marker-end="url(#arrowHead)"/>
+              <g class="concl concl--right"><text x="430" y="534">迷わない導線が見えてくる</text><line class="d-line d-line--under" pathLength="1" x1="330" y1="552" x2="530" y2="552"/></g>
+            </g>
+
+            <!-- Shape の図 -->
+            <g class="d" data-d="2">
+              <g class="pill" transform="translate(300 34)"><rect x="-140" y="-24" width="280" height="48" rx="24"/><text>整理した内容</text></g>
+              <line class="d-line d-line--blue" pathLength="1" x1="300" y1="58" x2="300" y2="112" marker-end="url(#arrowHead)"/>
+              <path class="d-line d-line--blue" pathLength="1" d="M300,352 L300,372 Q300,382 290,382 L120,382 Q110,382 110,392 L110,410 M300,372 Q300,382 310,382 L480,382 Q490,382 490,392 L490,410 M236,382 L236,410 M364,382 L364,410"/>
+              <g class="pill pill--sm" transform="translate(110 432)"><rect x="-54" y="-20" width="108" height="40" rx="20"/><text>構成</text></g>
+              <g class="pill pill--sm" transform="translate(236 432)"><rect x="-54" y="-20" width="108" height="40" rx="20"/><text>言葉</text></g>
+              <g class="pill pill--sm" transform="translate(364 432)"><rect x="-54" y="-20" width="108" height="40" rx="20"/><text>写真・図</text></g>
+              <g class="pill pill--sm" transform="translate(490 432)"><rect x="-54" y="-20" width="108" height="40" rx="20"/><text>表現手段</text></g>
+              <g class="concl"><text x="300" y="518">理解しやすく、行動につながる</text><line class="d-line d-line--under" pathLength="1" x1="140" y1="540" x2="460" y2="540"/></g>
+            </g>
+
+            <!-- 中心の円（3ステップ共通。位置・大きさ・色がスクロールで変わる） -->
+            <g class="m-core">
+              <circle class="m-core__a" r="80" fill="url(#gCore)"/>
+              <circle class="m-core__b" r="80" fill="url(#gCoreShape)"/>
+              <text class="m-core__t" data-t="0" y="2">Listen</text>
+              <text class="m-core__t" data-t="1" y="2">Organize</text>
+              <text class="m-core__t" data-t="2" y="2">Shape</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+    </section>
+    <!-- ===== ② Services & Works（青い背景） ===== -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="sec-title sec-title--white js-reveal">Services</h2>
+        <span class="sec-bar sec-bar--white js-bar" aria-hidden="true"></span>
+
+        <div class="services__grid">
+          <div class="services__copy">
+            <p class="services__catch js-reveal">伝えたいことに、<br>合う方法を。</p>
+            <p class="services__text js-reveal">誰に、どんな場面で届けたいか。<br>Web・紙・動画からご選択やご提案可能です。</p>
+          </div>
+          <ul class="services__list">
+            <li class="service js-reveal">
+              <p class="service__en">Web</p>
+              <p class="service__ja">お店やサービスの魅力を伝えたい</p>
+              <p class="service__items">Webサイト・LP・既存サイトの改善</p>
+            </li>
+            <li class="service js-reveal">
+              <p class="service__en">Graphic</p>
+              <p class="service__ja">情報をわかりやすく整理したい</p>
+              <p class="service__items">チラシ・パンフレット・図解・資料デザイン</p>
+            </li>
+            <li class="service js-reveal">
+              <p class="service__en">Motion</p>
+              <p class="service__ja">動きやストーリーで伝えたい</p>
+              <p class="service__items">動画編集・テロップ・モーション・AI動画</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ===== Works（制作実績） ===== -->
+        <div class="works" id="works">
+          <div class="works__head">
+            <p class="works__label">制作実績から探す</p>
+            <p class="works__note">何を作るか決まっていない段階でも、ご相談いただけます。</p>
+          </div>
+
+          <!-- 絞り込みボタン：data-filter の値と、カードの data-category をそろえると絞り込めます -->
+          <div class="works__filters" role="tablist" aria-label="実績のカテゴリー">
+            <button type="button" class="filter" data-filter="web">Webサイト、LP<span aria-hidden="true">→</span></button>
+            <button type="button" class="filter" data-filter="motion">動画、モーション<span aria-hidden="true">→</span></button>
+            <button type="button" class="filter" data-filter="graphic">バナー、チラシ、ロゴ<span aria-hidden="true">→</span></button>
+            <button type="button" class="filter is-active" data-filter="all">すべての制作実績<span aria-hidden="true">→</span></button>
+          </div>
+
+          <p class="works__current">#<span class="js-current">all works</span></p>
+
+          <ul class="works__list">
+            <!--
+              ┌───────────────────────────────────────────┐
+              │ 実績カードの増やし方                          │
+              │ 1. 下の <li class="work"> 〜 </li> をまるごとコピー │
+              │ 2. data-category を web / motion / graphic から選ぶ │
+              │ 3. 画像を images/works/ に入れて src を書き換える  │
+              │ 4. タイトルとタグ（#〜）を書き換える              │
+              │ 5. リンク先があれば href="#" を書き換える          │
+              │ 6. クリックで大きい画像を出したいときは、<a> に     │
+              │   data-popup="images/works/〇〇.png" を足す       │
+              │ 7. 動画を再生したいときは、<a> に                  │
+              │   data-video="videos/〇〇.mp4" を足す             │
+              │ 8. 公開中のサイトがあるときは、<a> に               │
+              │   href にURL・target="_blank"・data-site を書く      │
+              │   （クリックで別タブ。「公開中」ラベルが出ます）     │
+              │ ※ 画像がまだのカードは <div class="work__thumb is-empty"> │
+              │   のままにすると「準備中」の枠が出ます              │
+              └───────────────────────────────────────────┘
+            -->
+
+            <!-- ━━━━━━━━ ① HPデザイン（Webサイト・LP） ━━━━━━━━ -->
+            <!-- ▼ 実績 01：LUMiA IONIC PRO 商品LP ここから -->
+            <li class="work" data-category="web">
+              <a href="https://zawazawagit.github.io/hair-iron-lp/" class="work__link" target="_blank" rel="noopener" data-site="https://zawazawagit.github.io/hair-iron-lp/">
+                <div class="work__thumb">
+                  <img src="images/works/hp01.jpg" alt="LUMiA IONIC PRO 商品LP" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">LUMiA IONIC PRO 商品LP</p>
+                <p class="work__tags">#LP #企画 #デザイン #コーディング</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 01 ここまで -->
+
+            <!-- ▼ 実績 02：TRIVERA 採用LP ここから -->
+            <li class="work" data-category="web">
+              <a href="https://zawazawagit.github.io/trivera-lp/" class="work__link" target="_blank" rel="noopener" data-site="https://zawazawagit.github.io/trivera-lp/">
+                <div class="work__thumb">
+                  <img src="images/works/hp02.jpg" alt="TRIVERA 採用LP" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">TRIVERA 採用LP</p>
+                <p class="work__tags">#採用LP #企画 #デザイン #コーディング</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 02 ここまで -->
+
+            <!-- ▼ 実績 03：TOKINARU 飲食店検索サイト ここから -->
+            <li class="work" data-category="web">
+              <a href="https://zawazawagit.github.io/tokinaru/reference/Main.html" class="work__link" target="_blank" rel="noopener" data-site="https://zawazawagit.github.io/tokinaru/reference/Main.html">
+                <div class="work__thumb">
+                  <img src="images/works/hp03.jpg" alt="TOKINARU 飲食店検索サイト" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">TOKINARU 飲食店検索サイト</p>
+                <p class="work__tags">#Webサービス #UIデザイン #AIコンシェルジュ</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 03 ここまで -->
+
+            <!-- ▼ 実績 04：SILENT GRID 映画宣伝LP 企画書 ここから -->
+            <li class="work" data-category="web">
+              <a href="#" class="work__link" data-popup="images/works/hp04-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/hp04.jpg" alt="SILENT GRID 映画宣伝LP 企画書" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">SILENT GRID 映画宣伝LP 企画書</p>
+                <p class="work__tags">#映画宣伝LP #企画書 #世界観設計</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 04 ここまで -->
+
+            <!-- ▼ 実績 05：Layermate LP改善 企画書 ここから -->
+            <li class="work" data-category="web">
+              <a href="#" class="work__link" data-popup="images/works/hp05-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/hp05.jpg" alt="Layermate LP改善 企画書" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">Layermate LP改善 企画書</p>
+                <p class="work__tags">#LP改善 #企画書 #AIプロダクト</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 05 ここまで -->
+
+            <!-- ━━━━━━━━ ② 動画・モーション ━━━━━━━━ -->
+            <!-- ▼ 実績 06：キャラクターの3Dアニメーション ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion01.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion01.jpg" alt="キャラクターの3Dアニメーション" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">キャラクターの3Dアニメーション</p>
+                <p class="work__tags">#AI動画 #キャラクター</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 06 ここまで -->
+
+            <!-- ▼ 実績 07：ファッションイメージ映像 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion02.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion02.jpg" alt="ファッションイメージ映像" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">ファッションイメージ映像</p>
+                <p class="work__tags">#AI動画 #ファッション #世界観づくり</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 07 ここまで -->
+
+            <!-- ▼ 実績 08：ミュージックビデオ風の映像 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion03.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion03.jpg" alt="ミュージックビデオ風の映像" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">ミュージックビデオ風の映像</p>
+                <p class="work__tags">#AI動画 #MV #動画編集</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 08 ここまで -->
+
+            <!-- ▼ 実績 09：バックオフィスサービスの広告動画 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion04.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion04.jpg" alt="バックオフィスサービスの広告動画" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">バックオフィスサービスの広告動画</p>
+                <p class="work__tags">#CM #テロップ #15秒</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 09 ここまで -->
+
+            <!-- ▼ 実績 10：アニメ風ショート映像 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion05.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion05.jpg" alt="アニメ風ショート映像" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">アニメ風ショート映像</p>
+                <p class="work__tags">#AI動画 #アニメ</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 10 ここまで -->
+
+            <!-- ▼ 実績 11：キャラクターのオープニング映像 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion06.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion06.jpg" alt="キャラクターのオープニング映像" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">キャラクターのオープニング映像</p>
+                <p class="work__tags">#モーション #タイポグラフィ</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 11 ここまで -->
+
+            <!-- ▼ 実績 12：焼酎の縦型CM ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion07.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion07.jpg" alt="焼酎の縦型CM" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">焼酎の縦型CM</p>
+                <p class="work__tags">#縦型動画 #CM #15秒</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 12 ここまで -->
+
+            <!-- ▼ 実績 13：数学デジタル教科書の起動方法 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion08.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion08.jpg" alt="数学デジタル教科書の起動方法" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">数学デジタル教科書の起動方法</p>
+                <p class="work__tags">#説明動画 #モーション</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 13 ここまで -->
+
+            <!-- ▼ 実績 14：算数デジタル教科書の起動方法・ツールの使い方 ここから -->
+            <li class="work" data-category="motion">
+              <a href="#" class="work__link" data-video="videos/motion09.mp4">
+                <div class="work__thumb">
+                  <img src="images/works/motion09.jpg" alt="算数デジタル教科書の起動方法・ツールの使い方" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">算数デジタル教科書の起動方法・ツールの使い方</p>
+                <p class="work__tags">#説明動画 #モーション</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 14 ここまで -->
+
+            <!-- ━━━━━━━━ ③ その他（バナー・名刺・ロゴ・教科書） ━━━━━━━━ -->
+            <!-- ▼ 実績 15：オリジナルバナー制作 案1 ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/work02.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/work02.jpg" alt="オリジナルバナー制作 案1" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">オリジナルバナー制作 案1</p>
+                <p class="work__tags">#バナー #ペルソナ設計 #Photoshop</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 15 ここまで -->
+
+            <!-- ▼ 実績 16：オリジナルバナー制作 案2 ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/work04-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/work04.jpg" alt="オリジナルバナー制作 案2" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">オリジナルバナー制作 案2</p>
+                <p class="work__tags">#バナー #配色設計 #Photoshop</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 16 ここまで -->
+
+            <!-- ▼ 実績 17：大阪万博の案内バナー ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/banner05-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/banner05.jpg" alt="大阪万博の案内バナー" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">大阪万博の案内バナー</p>
+                <p class="work__tags">#バナー #ペルソナ設計 #ファミリー向け</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 17 ここまで -->
+
+            <!-- ▼ 実績 18：美容液の広告バナー ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/banner03-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/banner03.jpg" alt="美容液の広告バナー" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">美容液の広告バナー</p>
+                <p class="work__tags">#バナー #EC #コスメ</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 18 ここまで -->
+
+            <!-- ▼ 実績 19：ヘアアイロンの広告バナー（媒体別4サイズ） ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/banner04-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/banner04.jpg" alt="ヘアアイロンの広告バナー（媒体別4サイズ）" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">ヘアアイロンの広告バナー（媒体別4サイズ）</p>
+                <p class="work__tags">#バナー #AIデザイン #Meta #Yahoo #Google</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 19 ここまで -->
+
+            <!-- ▼ 実績 20：名刺デザイン ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/card01-popup.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/card01.jpg" alt="名刺デザイン" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">名刺デザイン</p>
+                <p class="work__tags">#名刺 #モックアップ</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 20 ここまで -->
+
+            <!-- ▼ 実績 21：名刺デザイン（横型） ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/card02-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/card02.jpg" alt="名刺デザイン（横型）" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">名刺デザイン（横型）</p>
+                <p class="work__tags">#名刺 #パーソナルブランディング</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 21 ここまで -->
+
+            <!-- ▼ 実績 22：管理栄養士「お客さま」の名刺 ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/card03-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/card03.jpg" alt="管理栄養士「お客さま」の名刺" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">管理栄養士「お客さま」の名刺</p>
+                <p class="work__tags">#名刺 #ブランディング</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 22 ここまで -->
+
+            <!-- ▼ 実績 23：管理栄養士「お客さま」のロゴ ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/logo01-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/logo01.jpg" alt="管理栄養士「お客さま」のロゴ" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">管理栄養士「お客さま」のロゴ</p>
+                <p class="work__tags">#ロゴ #ブランディング</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 23 ここまで -->
+
+            <!-- ▼ 実績 24：ロゴタイプの実験 ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/logo02-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/logo02.jpg" alt="ロゴタイプの実験" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">ロゴタイプの実験</p>
+                <p class="work__tags">#ロゴ #タイポグラフィ #グラフィック</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 24 ここまで -->
+
+            <!-- ▼ 実績 25：デジタル教科書 体験版のもくじデザイン ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/textbook01-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/textbook01.jpg" alt="デジタル教科書 体験版のもくじデザイン" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">デジタル教科書 体験版のもくじデザイン</p>
+                <p class="work__tags">#UIデザイン #教科書 #Illustrator</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 25 ここまで -->
+
+            <!-- ▼ 実績 26：デジタル教科書の使い方ガイド ここから -->
+            <li class="work" data-category="graphic">
+              <a href="#" class="work__link" data-popup="images/works/textbook02-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/textbook02.jpg" alt="デジタル教科書の使い方ガイド" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">デジタル教科書の使い方ガイド</p>
+                <p class="work__tags">#マニュアル #図解 #エディトリアル</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 26 ここまで -->
+
+            <!-- ━━━━━━━━ ④ Webの調査・提案など ━━━━━━━━ -->
+            <!-- ▼ 実績 27：ワイヤーフレーム作成 ここから -->
+            <li class="work" data-category="web">
+              <a href="#" class="work__link" data-popup="images/works/work01-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/work01.jpg" alt="ワイヤーフレーム作成" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">ワイヤーフレーム作成</p>
+                <p class="work__tags">#Figma #LP #競合調査</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 27 ここまで -->
+
+            <!-- ▼ 実績 28：Webサイト改善提案書 ここから -->
+            <li class="work" data-category="web">
+              <a href="#" class="work__link" data-popup="images/works/work03-detail.jpg">
+                <div class="work__thumb">
+                  <img src="images/works/work03.jpg" alt="Webサイト改善提案書" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">Webサイト改善提案書</p>
+                <p class="work__tags">#現状調査 #キーワード分析 #改善提案</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 28 ここまで -->
+
+            <!-- ▼ 実績 29：WordPressでのサイト制作 ここから -->
+            <li class="work" data-category="web">
+              <a href="https://p.dxup.jp/k6589/" class="work__link" target="_blank" rel="noopener">
+                <div class="work__thumb">
+                  <img src="images/works/work05.jpg" alt="WordPressでのサイト制作" loading="lazy" decoding="async">
+                </div>
+                <p class="work__title">WordPressでのサイト制作</p>
+                <p class="work__tags">#WordPress #歯科医院 #架空サイト</p>
+              </a>
+            </li>
+            <!-- ▲ 実績 29 ここまで -->
+
+
+          </ul>
+          <p class="works__empty" hidden>このカテゴリーの実績は準備中です。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ④ About ===== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__head">
+          <h2 class="sec-title sec-title--xl js-reveal">About</h2>
+          <p class="about__ja js-reveal">私について</p>
+        </div>
+        <span class="sec-bar sec-bar--dark js-bar" aria-hidden="true"></span>
+
+        <div class="about__grid">
+          <div class="about__visual" aria-hidden="true">
+            <svg class="about__orbit" viewBox="-8 -8 301 271">
+              <g transform="rotate(-8 142.5 127.5)">
+                <ellipse class="about__ring" cx="142.5" cy="127.5" rx="142" ry="127"/>
+                <!-- 青い弧：同じ楕円の一部だけを描くので線がずれない -->
+                <ellipse class="about__arc" cx="142.5" cy="127.5" rx="142" ry="127" pathLength="100" stroke-dasharray="0 6 11 33 17 33"/>
+                <rect class="about__sq" x="-4" y="123" width="9" height="9"/>
+              </g>
+            </svg>
+            <img class="about__chara" src="images/chara.png" alt="" width="327" height="443">
+          </div>
+
+          <div class="about__body">
+            <p class="about__hello js-reveal">タキザワと申します。</p>
+            <p class="about__text js-reveal">Web・グラフィック・動画を中心に、「伝えたいことが、しっかりと伝える」<br>デザインを目指して制作しています。<br>企画の段階からご一緒し、目的に合った表現を考え、<br>最後まで伴走し、丁寧にかたちにすることを大切にしています。</p>
+
+            <div class="tools js-reveal">
+              <h3 class="tools__title">使用ツール</h3>
+              <ul class="tools__list">
+                <li>Figma / Illustrator / Photoshop / Premiere Pro /</li>
+                <li>After Effects / HTML・CSS / WordPress /</li>
+                <li>Word/Excel/PowerPoint</li>
+                <li>ChatGPT / Google Flow / Suno</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ⑦ Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="contact__box js-box">
+        <span class="sq sq--tl"></span><span class="sq sq--tr"></span><span class="sq sq--bl"></span><span class="sq sq--br"></span>
+        <div class="contact__head">
+          <h2 class="sec-title sec-title--xl sec-title--white js-reveal">Contact</h2>
+          <p class="about__ja about__ja--white js-reveal">お問い合わせ</p>
+        </div>
+        <span class="sec-bar sec-bar--white js-bar" aria-hidden="true"></span>
+        <p class="contact__lead js-reveal">お店やサービスの魅力を、もっと伝わる形に。</p>
+        <p class="contact__text js-reveal">Webサイトの見直し、チラシや動画の制作など、お仕事のご相談をお待ちしています。採用に関するご連絡もこちらからどうぞ。</p>
+
+        <!--
+          ▼ お問い合わせの送信先：Web3Forms（無料・月250件まで）
+            1. https://web3forms.com で受け取りたいメールアドレスを入れると「Access Key」がメールで届く
+            2. 下の value="ここにアクセスキー" を、届いたキーに書き換える
+            → 送信されると、そのメールアドレスに内容が届きます
+        -->
+        <form class="form" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="ここにアクセスキー">
+          <input type="hidden" name="subject" value="【ポートフォリオ】お問い合わせが届きました">
+          <input type="hidden" name="from_name" value="TAKIZAWA ポートフォリオ">
+          <input type="checkbox" name="botcheck" class="form__bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="form__row">
+            <span class="form__label">お名前</span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label class="form__row">
+            <span class="form__label">メールアドレス</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="form__row">
+            <span class="form__label">ご相談内容</span>
+            <textarea name="message" rows="8" required></textarea>
+          </label>
+          <div class="form__submit">
+            <button type="submit" class="btn-glow">相談内容を送る</button>
+            <p class="form__msg" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== ページトップへ戻るボタン（右下についてくる。マウスを乗せるとロゴに変わる） ===== -->
+  <a href="#top" class="totop" aria-label="ページの先頭へ戻る">
+    <span class="totop__arrow" aria-hidden="true">↑</span>
+    <img class="totop__logo" src="images/totop.png" alt="" width="219" height="220">
+  </a>
+
+  <!-- ===== 実績の拡大表示（ポップアップ） ===== -->
+  <div class="popup" id="popup" role="dialog" aria-modal="true" aria-label="実績の拡大画像" hidden>
+    <div class="popup__bg" data-close></div>
+    <div class="popup__body" data-lenis-prevent>
+      <img class="popup__img" src="" alt="">
+      <video class="popup__video" controls playsinline preload="none" hidden></video>
+    </div>
+    <a class="popup__site" href="#" target="_blank" rel="noopener" hidden>公開中のサイトを見る<span aria-hidden="true">↗</span></a>
+    <button type="button" class="popup__close" data-close aria-label="閉じる"><span></span><span></span></button>
+  </div>
+
+  <!-- ===== フッター ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <ul class="footer__nav">
+        <li><a href="#top">Top</a></li>
+        <li><a href="#stance">Our Stance</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© TAKIZAWA</p>
+  </footer>
+
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
