@@ -226,7 +226,7 @@
   const applyFilter = (key) => {
     let shown = 0;
     works.forEach((w) => {
-      const hit = key === 'all' || w.dataset.category === key;
+      const hit = key === 'all' || w.dataset.category.split(' ').includes(key);
       w.classList.toggle('is-hidden', !hit);
       w.classList.remove('is-appear');
       if (hit) {

@@ -655,6 +655,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   background: #fff; color: var(--blue);
   font-family: var(--sans); font-size: 11px; letter-spacing: .08em;
 }
+.work__link[data-site] .work__thumb[data-label]::before { content: attr(data-label); }
 @keyframes popFade { from { opacity: 0; } }
 @keyframes popIn { from { opacity: 0; transform: translateY(30px) scale(.97); } }
 .work__link[data-popup] .work__thumb::after { content: "View"; }
