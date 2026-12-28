@@ -415,7 +415,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .process { position: relative; padding-block: 8vh 4vh; }
 .process__inner {
   width: 100%;
-  max-width: 1360px;
+  max-width: 1520px;
   margin-inline: auto;
   padding-inline: var(--gutter);
   display: grid;
@@ -441,7 +441,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .process[data-step="2"] [data-go="2"] { color: var(--blue); }
 
 /* 文章：1ステップ＝画面1枚分の高さ。今のステップ以外は少し薄く */
-.step { min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding-block: 6vh; opacity: .35; transition: opacity .6s var(--ease); }
+.step { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-block: 6vh; opacity: .35; transition: opacity .6s var(--ease); }
 .step.is-active { opacity: 1; }
 .step__head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .step__name { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 3.6vw, 51px); line-height: 1.2; }
@@ -451,8 +451,14 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .step__body { margin-top: 26px; display: grid; gap: 18px; font-size: 13px; line-height: 1.85; letter-spacing: .06em; }
 
 /* 右の図（画面に残る） */
-.process__figure { position: sticky; top: 128px; /* 上のメニューのすぐ下に固定 */ width: 100%; max-width: 560px; justify-self: center; }
-.diagram { width: 100%; height: auto; max-height: calc(100vh - 160px); overflow: visible; }
+.process__figure {
+  /* 画面の高さいっぱいの箱の中で、図を上下中央に置く（左の文章・ナビと高さがそろう） */
+  position: sticky; top: 0; height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding-block: 96px 24px; /* 上はメニューの分あける */
+  width: 100%; max-width: 720px; justify-self: center;
+}
+.diagram { width: 100%; height: auto; max-height: calc(100vh - 140px); overflow: visible; }
 /* スマホ用にコピーした図は、パソコン幅では出さない */
 .step__figure { display: none; }
 .diagram text { font-family: var(--serif); text-anchor: middle; dominant-baseline: middle; }
@@ -757,6 +763,17 @@ body.is-popup-open { overflow: hidden; }
 .footer__nav a { font-size: clamp(18px, 1.81vw, 26px); line-height: 1.5; position: relative; transition: color .3s, padding .4s var(--ease); }
 .footer__nav a:hover { color: var(--blue); padding-left: 10px; }
 .footer__copy { margin-top: 64px; text-align: center; font-family: var(--en); font-size: clamp(18px, 2.01vw, 29px); }
+
+/* 大きい画面：図と文字をひとまわり大きく */
+@media (min-width: 1600px) {
+  .process__inner { max-width: 1760px; grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1.25fr); }
+  .process__figure { max-width: 860px; }
+  .process__nav button { font-size: 32px; }
+  .step__name { font-size: 64px; }
+  .step__desc { font-size: 17px; }
+  .step__lead { font-size: 30px; }
+  .step__body { font-size: 15px; }
+}
 
 /* =========================================================
    レスポンシブ（タブレット・スマホ）
