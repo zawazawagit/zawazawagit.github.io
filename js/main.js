@@ -178,7 +178,7 @@
   };
 
   function updateProcess() {
-    if (isSP()) return;
+    if (isSP()) { updateSP(); return; }
     target = calcT();
     if (!ticking) { ticking = true; requestAnimationFrame(loop); }
   }
@@ -213,7 +213,35 @@
       wrap.appendChild(clone);
       step.appendChild(wrap);
     });
+    updateSP();
   };
+
+  /* スマホ：図が画面に入ってくる量 p（0〜1）に合わせて動かす
+     Organize・Shape はひとつ前の形から変形、Listen は外の輪と線が描かれる */
+  function updateSP() {
+    if (reduce) return;
+    proc.querySelectorAll('.step__figure .diagram').forEach((svg, i) => {
+      const r = svg.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const p = ease(clamp01((vh - r.top) / (vh * .55))); // 図の上が画面の下に来てから、画面の45%の位置で完成
+      if (svg._p !== undefined && Math.abs(svg._p - p) < .002) return;
+      svg._p = p;
+      if (i === 0) {
+        renderShape(svg, 0);
+        const ring = svg.querySelector('.m-ring');
+        ring.setAttribute('r', lerp(80, 158, p));
+        ring.style.opacity = p;
+        const s0 = .7 + .3 * p;
+        svg.querySelector('.m-core').setAttribute('transform', `translate(300 250) scale(${s0})`);
+        const g = svg.querySelector('.d[data-d="0"]');
+        g.style.opacity = p;
+        g.querySelectorAll('.d-line').forEach((l) => { l.style.strokeDashoffset = 1 - p; });
+        g.querySelectorAll('.d-dot').forEach((d) => { d.setAttribute('r', 5 * p); });
+      } else {
+        renderShape(svg, i - (1 - p) * .95);
+      }
+    });
+  }
   renderShape(figure, 0);
 
   /* ---------- 6. 実績の絞り込み ---------- */
