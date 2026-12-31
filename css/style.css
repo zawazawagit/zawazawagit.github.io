@@ -58,6 +58,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   padding-inline: var(--gutter);
 }
 
+/* 言葉の途中で改行しない */
+.nobr { display: inline-block; }
+
 /* ---------- 共通：見出し ---------- */
 .sec-title {
   font-family: var(--en);
@@ -249,9 +252,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   background: var(--blue);
   color: var(--white);
   border-radius: 999px;
-  transition: background .4s;
+  box-shadow: inset 0 0 0 1px var(--blue); /* 枠線（大きさが変わらないように影で描く） */
+  transition: background .4s, color .4s;
 }
-.header__contact:hover { background: var(--ink); }
+.header__list a.header__contact.is-current { color: var(--white); } /* お問い合わせの場所でも文字が消えないように */
+@media (hover: hover) and (min-width: 861px) {
+  .header__list a.header__contact:hover { background: transparent; color: var(--blue); } /* 青い枠と青い文字だけにする */
+}
 .header__menu { display: none; }
 
 /* =========================================================
