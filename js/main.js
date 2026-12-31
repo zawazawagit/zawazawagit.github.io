@@ -33,18 +33,14 @@
   });
 
   /* ---------- 2. オープニング → ヒーローの文字が出る ---------- */
-  const start = () => {
-    root.classList.add('is-loaded');
-    const chara = document.querySelector('.hero__chara');
-    if (chara && !reduce) setTimeout(() => chara.classList.add('is-floating'), 3000);
-  };
+  const start = () => root.classList.add('is-loaded');
   // 画像やフォントの読み込み完了は待たずに、HTMLが読めたらすぐ開く
   let started = false;
   const go = () => { if (!started) { started = true; start(); } };
-  const ready = () => setTimeout(go, reduce ? 0 : 500);
+  const ready = () => { setTimeout(go, reduce ? 0 : 1250); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready);
   else ready();
-  setTimeout(go, 1500); // 念のための保険
+  setTimeout(go, 2200); // 念のための保険
 
   /* ---------- 3. スクロールでふわっと出す ---------- */
   const io = new IntersectionObserver((entries) => {
@@ -86,9 +82,9 @@
     menuBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
   });
 
-  /* ---------- 5. Listen / Organize / Shape（gpcorp風）----------
-     文章はふつうにスクロール。右の図は画面に残り、スクロール量 t（0=Listen 〜 2=Shape）に合わせて
-     中心の円が動き・縮み・大きくなり、線が描かれ、ラベルが入れ替わります */
+  /* ---------- 5. Listen / Organize / Shape ----------
+     画面に1枚が残り、スクロール量 t（0=Listen 〜 2=Shape）に合わせて
+     まんなかの円が縮み・大きくなり、線が描かれ、右の文章が入れ替わります */
   const clamp01 = (v) => Math.min(Math.max(v, 0), 1);
   const lerp = (a, b, k) => a + (b - a) * k;
   const ease = (k) => k * k * (3 - 2 * k);
@@ -143,7 +139,6 @@
 
   const proc = document.querySelector('.process');
   const steps = [...proc.querySelectorAll('.step')];
-  const bar = proc.querySelector('.process__bar');
   const figure = proc.querySelector('.diagram');
   let curStep = -1, target = 0, shown = 0, ticking = false;
 
@@ -154,18 +149,13 @@
     steps.forEach((s, n) => s.classList.toggle('is-active', n === i));
   };
 
-  /* 画面の真ん中が、どの文章の間にあるか → t */
+  /* スクロール量 → t。各ステップの前後では形が止まり、文章を読めるようにする */
+  const SPAN = 2.5, REST = .25;
   const calcT = () => {
-    const mid = window.innerHeight / 2;
-    const cs = steps.map((s) => { const r = s.getBoundingClientRect(); return r.top + r.height / 2; });
-    if (mid <= cs[0]) return 0;
-    for (let n = 0; n < cs.length - 1; n++) {
-      if (mid <= cs[n + 1]) {
-        const f = (mid - cs[n]) / (cs[n + 1] - cs[n]);
-        return n + ease(clamp01((f - .2) / .6)); // 文章の真ん中あたりでは形が止まる
-      }
-    }
-    return 2;
+    const r = proc.getBoundingClientRect();
+    const raw = clamp01(-r.top / (r.height - window.innerHeight)) * SPAN - REST;
+    const v = Math.min(Math.max(raw, 0), 2), n = Math.min(Math.floor(v), 1);
+    return n + ease(clamp01((v - n - .25) / .5));
   };
 
   const loop = () => {
@@ -173,7 +163,6 @@
     if (Math.abs(target - shown) < .0015) shown = target;
     renderShape(figure, shown);
     setStep(Math.round(shown));
-    bar.style.setProperty('--bar', (shown / 2 * 2.51).toFixed(3));
     if (shown !== target) requestAnimationFrame(loop); else ticking = false;
   };
 
@@ -183,12 +172,11 @@
     if (!ticking) { ticking = true; requestAnimationFrame(loop); }
   }
 
-  /* 左のナビを押すと、その文章が画面の真ん中に来るまでスクロール */
+  /* 下のナビを押すと、そのステップまでスクロール */
   proc.querySelectorAll('[data-go]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const s = steps[Number(btn.dataset.go)];
-      const r = s.getBoundingClientRect();
-      scrollToY(window.scrollY + r.top + r.height / 2 - window.innerHeight / 2);
+      const r = proc.getBoundingClientRect();
+      scrollToY(window.scrollY + r.top + (r.height - window.innerHeight) * (Number(btn.dataset.go) + REST) / SPAN);
     });
   });
 
@@ -209,9 +197,10 @@
           });
         });
       });
+      clone.querySelectorAll('.layer').forEach((l) => { l.style.fill = `url(#gLayer-${i})`; });
       renderShape(clone, i);
       wrap.appendChild(clone);
-      step.appendChild(wrap);
+      step.insertBefore(wrap, step.querySelector('.step__body')); // 図 → 説明の順
     });
     updateSP();
   };
